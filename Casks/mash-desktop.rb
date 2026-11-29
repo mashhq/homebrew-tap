@@ -1,6 +1,6 @@
 cask "mash-desktop" do
-  version "0.3.2"
-  sha256 "e7533002e938a0092bc77df4e10e75c875efc72ec162458c5e447108fdf1ea94"
+  version "0.3.3"
+  sha256 "ce640517c2df7ab121a35eeddfde1cb9d79d512fb271938c6cdc2ce957420448"
 
   url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-desktop-macos-arm64.dmg"
   name "Mash"
