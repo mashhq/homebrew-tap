@@ -1,24 +1,24 @@
 class Mash < Formula
   desc "Search past coding-agent chats from your browser, terminal, or agents"
   homepage "https://github.com/mashhq/mash"
-  version "0.3.1"
+  version "0.3.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-aarch64-apple-darwin.tar.gz"
-      sha256 "a05727edd1e949cb6122401e53467cc9150df7b31c26fcdefe28cbaf8faf3d9f"
+      sha256 "30bcbb2acc577304eef12efc31f99a756b42380d49e63dbecd40c7afca7300a1"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f3023621e660196fb0caafbabf98cf8a2e2abb13ff0dc41c48de1730ab763556"
+      sha256 "e6a394eb461059e3202f01420473b1164afeee5078abec1e66b67c06eba02a96"
     end
     on_arm do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "46df474b67239ed502d8fb2ad0b1dad9c128bd06a4365e5cdf575ff56f7048e6"
+      sha256 "24c515a15562471d3713a585e370f529756b2b104eba410cac6cc5126873bfba"
     end
   end
 
