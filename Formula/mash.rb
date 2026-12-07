@@ -1,24 +1,24 @@
 class Mash < Formula
   desc "Search past coding-agent chats from your browser, terminal, or agents"
   homepage "https://github.com/mashhq/mash"
-  version "0.3.3"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-aarch64-apple-darwin.tar.gz"
-      sha256 "616b725aa44070760284d9c9f0a0fd43caa93e5f15a68100483b1f17d61432a9"
+      sha256 "39b29f27f1b4065051bb5ceb95420f162c826663e944f79d73fdbf567a32de58"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b47146425c8df9b35d3431e2e87d58338c054643e5d1e1598194a83c6326b24b"
+      sha256 "ab604520d6eabb13c77c175e7b2fce459d42c63c1758e63f2ddd93d36b2bbb98"
     end
     on_arm do
       url "https://github.com/mashhq/mash/releases/download/v#{version}/mash-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b314764964eff755077ff5ad5020d73c4072d2c25e3c24ae20db7c965ab7cc37"
+      sha256 "b36ed885e8700ffe18fe5f331b849e1f143940be46ba407b142122a057cc14ba"
     end
   end
 
@@ -28,8 +28,9 @@ class Mash < Formula
 
   def caveats
     <<~EOS
-      Start local search and choose which histories to read.
-        mash qdrant install
+      Start the Mash service (it needs Docker or Podman), then choose which
+      histories to read.
+        mash services start
         mash init
       Open the browser dashboard.
         mash dash
